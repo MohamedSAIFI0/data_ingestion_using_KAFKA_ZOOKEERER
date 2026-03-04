@@ -1,0 +1,4 @@
+Laptop,1200
+Phone,800
+smartphone,900
+Keyboard,50
